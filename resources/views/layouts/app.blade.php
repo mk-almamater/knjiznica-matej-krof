@@ -76,7 +76,7 @@
                                 <path d="M5 8.5c1.6 0 3 .3 4.2.8M5 11.5c1.6 0 3 .3 4.2.8M19 8.5c-1.6 0-3 .3-4.2.8M19 11.5c-1.6 0-3 .3-4.2.8" stroke="#a5b4fc" stroke-width="1.2" stroke-linecap="round" fill="none"/>
                             </svg>
                         </span>
-                        <strong>Knjižnica</strong>
+                        <strong>Knjižnica</strong> - Matej Krof
                     </a>
                 </li>
             </ul>
