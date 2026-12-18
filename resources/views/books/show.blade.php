@@ -35,6 +35,7 @@
         <p><strong>Jezik:</strong> {{ $languages[$book->language] ?? $book->language }}</p>
         <p><strong>Število strani:</strong> {{ $book->pages }}</p>
         <p><strong>Število izvodov:</strong> {{ $book->copies }}</p>
+        <p><strong>Opomba o stanju:</strong> {{ $book->note ?? '–' }}</p>
         <p><strong>Na voljo za izposojo:</strong> {{ $book->is_available ? 'da' : 'ne' }}</p>
         <p><strong>Datum izida:</strong> {{ $book->published_at?->format('d. m. Y H:i') ?? '–' }}</p>
     </article>

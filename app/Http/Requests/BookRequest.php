@@ -22,6 +22,7 @@ class BookRequest extends FormRequest
             'language' => ['required', Rule::in(['sl', 'hr', 'en', 'de', 'it'])],
             'pages' => ['required', 'integer', 'min:1'],
             'copies' => ['required', 'integer', 'between:1,255'],
+            'note' => ['nullable', 'string' , 'max:20000'],
             'is_available' => ['required', 'boolean'],
             'published_at' => ['nullable', 'date'],
         ];

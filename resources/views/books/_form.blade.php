@@ -89,6 +89,13 @@
     <small>{{ $message }}</small>
 @enderror
 
+<label for="note">Opomba o stanju</label>
+<textarea id="note" name="note" rows="3"
+          @error('note') aria-invalid="true" @enderror>{{ old('note', $book->note) }}</textarea>
+@error('note')
+    <small>{{ $message }}</small>
+@enderror
+
 <label>
     <input type="hidden" name="is_available" value="0">
     <input type="checkbox" name="is_available" value="1"

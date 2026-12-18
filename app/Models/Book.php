@@ -18,6 +18,7 @@ class Book extends Model
         'language',
         'pages',
         'copies',
+        'note',
         'is_available',
         'published_at',
     ];
